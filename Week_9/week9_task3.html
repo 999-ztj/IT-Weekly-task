@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rees International</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f7;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: #ffffff;
+      border-bottom: 2px solid #ccc;
+    }
+
+    .topbar {
+      max-width: 900px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+    }
+
+    .logo {
+      width: 100px;
+      height: 60px;
+      border: 2px solid #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: #777;
+    }
+
+    nav a {
+      margin-left: 10px;
+      padding: 6px 10px;
+      text-decoration: none;
+      color: #1a2e4a;
+      font-size: 13px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background: #e6eaf0;
+    }
+
+    .subbar {
+      max-width: 900px;
+      margin: auto;
+      text-align: right;
+      font-size: 12px;
+      color: #777;
+      padding: 5px 15px 10px;
+      border-top: 1px solid #ccc;
+    }
+
+    /* MAIN */
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 25px 15px;
+    }
+
+    main h2 {
+      margin-bottom: 20px;
+      font-size: 22px;
+      color: #1a2e4a;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .card {
+      background: #eaecef;
+      border: 1px solid #ccc;
+      padding: 12px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .card-logo {
+      width: 70px;
+      height: 60px;
+      border: 1px solid #aaa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #888;
+      background: white;
+    }
+
+    .card-text h4 {
+      margin-bottom: 4px;
+      color: #2e6da4;
+      font-size: 14px;
+    }
+
+    .card-text p {
+      font-size: 12px;
+      color: #555;
+    }
+
+    .ceo {
+      font-style: italic;
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: white;
+      border-top: 2px solid #ccc;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    .footer-grid {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 15px;
+    }
+
+    footer h3 {
+      font-size: 13px;
+      margin-bottom: 10px;
+      color: #1a2e4a;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer ul li {
+      margin-bottom: 5px;
+      font-size: 12px;
+    }
+
+    .map-box {
+      height: 100px;
+      border: 1px solid #aaa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #777;
+      font-size: 12px;
+      background: #eee;
+    }
+
+    .address {
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="topbar">
+    <div class="logo">LOGO</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#" style="background:#2e6da4;color:white;">Work</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <div class="subbar">
+    Calle de tu Oficina 20, Madrid · Tel: 91 756
+  </div>
+</header>
+
+<!-- MAIN -->
+<main>
+  <h2>Who We Work With</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-logo">Logo</div>
+      <div class="card-text">
+        <h4>Coca Cola</h4>
+        <div class="ceo">Steve Jobs – CEO</div>
+        <p>We worked with this company to improve business performance and growth.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-logo">Logo</div>
+      <div class="card-text">
+        <h4>Pepsi</h4>
+        <div class="ceo">John Smith – CEO</div>
+        <p>Helped with marketing strategies and customer engagement.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-logo">Logo</div>
+      <div class="card-text">
+        <h4>Nike</h4>
+        <div class="ceo">Mark Lee – CEO</div>
+        <p>Worked on branding and international expansion projects.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-logo">Logo</div>
+      <div class="card-text">
+        <h4>Adidas</h4>
+        <div class="ceo">Sarah Kim – CEO</div>
+        <p>Provided consulting for product development and sales growth.</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+
+    <div>
+      <h3>Site Map</h3>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Work</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Testimonial</h3>
+      <p style="font-size:12px;">
+        Great service and support. Helped our company grow fast.
+      </p>
+      <p style="font-size:12px;"><i>— CEO, Windsor Foods</i></p>
+    </div>
+
+    <div class="map-box">Map</div>
+
+    <div>
+      <h3>Where are we?</h3>
+      <div class="address">
+        Calle de tu Oficina 20<br>
+        Madrid<br>
+        Tel: 91 756
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>

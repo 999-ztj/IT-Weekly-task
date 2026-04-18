@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task 1</title>
+  <style>
+    body { font-family: Georgia, serif; }
+
+    .wrapper {
+      width: 610px;
+      height: 290px;
+      border: 2px solid #cccc99;
+      background: #ffffcc;
+      position: relative;
+    }
+
+    .box {
+      position: absolute;
+      border: 1px solid #777;
+      box-sizing: border-box;
+    }
+
+    /* Headers */
+    .h1 { width:205px; height:46px; left:0; top:0; background:#fff; text-align:center; font-weight:bold; line-height:46px; }
+    .h2 { width:222px; height:46px; left:205px; top:0; background:#fff; text-align:center; font-weight:bold; line-height:46px; }
+    .h3 { width:183px; height:46px; left:427px; top:0; background:#fff; text-align:center; font-weight:bold; line-height:46px; }
+
+    /* Left column */
+    .left {
+      width:205px; height:244px;
+      left:0; top:46px;
+      background:#add8e6;
+      padding:10px;
+    }
+
+    /* B and C */
+    .b { width:222px; height:64px; left:205px; top:46px; background:yellow; text-align:center; line-height:64px; font-size:20px; }
+    .c { width:183px; height:64px; left:427px; top:46px; background:red; color:white; text-align:center; line-height:64px; font-size:20px; }
+
+    /* Bottom right */
+    .right {
+      width:405px; height:180px;
+      left:205px; top:110px;
+      background:#006400;
+      color:white;
+      padding:10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="box h1">Column 1</div>
+  <div class="box h2">Column 2</div>
+  <div class="box h3">Column 3</div>
+
+  <div class="box left">
+    A numbered list:
+    <ol>
+      <li>Able</li>
+      <li>Baker</li>
+      <li>Charlie</li>
+      <li>Delta</li>
+      <li>Echo</li>
+    </ol>
+  </div>
+
+  <div class="box b">B</div>
+  <div class="box c">C</div>
+
+  <div class="box right">
+    An unnumbered list:
+    <ul>
+      <li>Pounds</li>
+      <li>Dollars</li>
+      <li>Euro</li>
+      <li>Yen</li>
+      <li>Roubles</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>
